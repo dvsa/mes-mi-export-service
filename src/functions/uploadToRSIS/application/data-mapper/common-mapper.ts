@@ -95,7 +95,7 @@ export const mapCommonData = (result: ResultUpload): DataField[] => {
     field('EXAMINER_ACTION_PHYSICAL_HANDBRAKE', optionalBoolean(r, 'testData.ETA.physicalType.handbrake')),
     field('EXAMINER_ACTION_PHYSICAL_FOOTBRAKE', optionalBoolean(r, 'testData.ETA.physicalType.footbrake')),
     field('EXAMINER_ACTION_PHYSICAL_OTHER', optionalBoolean(r, 'testData.ETA.physicalType.other')),
-    field('EXAMINER_ACTION_PHYSICAL_OTHER_TEXT', optional(r, 'testData.ETA.physicalType.otherText', null)),
+    field('EXAMINER_ACTION_PHYSICAL_OTHER_COMMENT', optional(r, 'testData.ETA.physicalType.otherText', null)),
 
     field('DUAL_CONTROL_IND', optionalBoolean(r, 'vehicleDetails.dualControls')),
     //  unused - SURVEY_A_INDxxx
